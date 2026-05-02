@@ -7,7 +7,7 @@ public class Main {
         int firstFriday = 1;
         for (int dayNumber = 1; dayNumber <= 31; dayNumber++) {
             if ((dayNumber - firstFriday) % 7 == 0) {
-                System.out.println("Сегодня пятница " + dayNumber + "-е число");
+                System.out.println("Сегодня пятница " + dayNumber + "-е число. Необходимо подготовить отчет");
             }
         }
         // task 2.1
